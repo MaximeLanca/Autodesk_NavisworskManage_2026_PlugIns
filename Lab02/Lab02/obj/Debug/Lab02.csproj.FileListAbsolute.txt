@@ -1,0 +1,6 @@
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\bin\Debug\Lab02.dll
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\bin\Debug\Lab02.pdb
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\obj\Debug\Lab02.csproj.AssemblyReference.cache
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\obj\Debug\Lab02.csproj.CoreCompileInputs.cache
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\obj\Debug\Lab02.dll
+C:\Users\Maxime LANCA\AppData\Roaming\Autodesk\Navisworks Manage 2026\Plugins\Lab02\Lab02\obj\Debug\Lab02.pdb

@@ -1,0 +1,1 @@
+# Autodesk_NavisworskManage_2026_PlugIns
